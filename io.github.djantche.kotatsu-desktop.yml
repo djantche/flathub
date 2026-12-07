@@ -1,6 +1,3 @@
-# Flathub manifest. It repackages the Linux archive published on GitHub Releases
-# (built by .github/workflows/release.yml), which already contains the .desktop file,
-# the AppStream metadata and the icon from this folder.
 id: io.github.djantche.kotatsu-desktop
 runtime: org.freedesktop.Platform
 runtime-version: '26.08'
